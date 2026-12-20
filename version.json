@@ -11,9 +11,9 @@
     }
   },
   "web": {
-    "version": "1.0.15",
-    "url": "https://github.com/DaniiCanlob/car-manager-releases/releases/download/web-1.0.15/web-1.0.15.zip",
-    "sha256": "f5e86b6e0ff0fd7bb33898cbdc5e6d5f95f51cb9176987efa75c7c86f24223a6",
+    "version": "1.0.16",
+    "url": "https://github.com/DaniiCanlob/car-manager-releases/releases/download/web-1.0.16/web-1.0.16.zip",
+    "sha256": "122d57afbef7b899e91ee33b1ea23bf57389ce04cbb73a4e32f34376b68029c7",
     "minNativo": "1.0.10"
   }
 }
